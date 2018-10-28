@@ -5,4 +5,4 @@
 ![](https://i.gyazo.com/d3e64d91696322d9d2f2b1eac505b355.png)
 
 # Sequence diagram:
-url - 
+https://i.gyazo.com/e90f52a4965587da9e6a8a65193d8acb.png
