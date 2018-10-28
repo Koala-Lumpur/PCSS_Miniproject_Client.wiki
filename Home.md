@@ -10,7 +10,8 @@ This was created for a school project in the Medialogy line, Aalborg university 
 The Instructions are as follows:
 
 1. Download the repository for both the server and the client.
-2. Run the server.
-3. Run four seperate instances of the client.
-4. Enter a name, desired class in all four clients, following the instructions shown in the console.
-5. Type 'ready' in all four clients.
+2. Open both projects in the Eclipse IDE
+3. Run the server.
+4. Run four seperate instances of the client.
+5. Enter a name, desired class in all four clients, following the instructions shown in the console.
+6. Type 'ready' in all four clients.
