@@ -1,0 +1,20 @@
+# A client has the following features:
+
+* choosing a name (with the exclusion of empty value)
+* selecting a class out of the 4 implemented classes (warrior, ranger, mage, assassin)
+* selecting which team to join (out of the two teams)
+* using a list of commands (help, stats, ready, showteam)
+* connecting to a lobby with (max 4 client at a time)
+* entering the first turn of a game after all four players are ready
+* selecting a skill
+* selecting a target out of the four connected clients
+
+# Client features not implemented:
+
+* combat
+* dealing damage and sending the value to the server
+* getting hit by another player and receiving this value from the server
+* not being able to hit team members or yourself
+* entering new turns until one of the two teams win
+* disconnecting from the server
+
