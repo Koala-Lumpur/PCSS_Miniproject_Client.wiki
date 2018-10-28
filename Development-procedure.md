@@ -18,4 +18,10 @@ First we produced a product backlog, which looks as follows:
 
 For planning the sprints a web application called ClickUp was used, where each sprint would be split up in a graphical interface that is easy to read. With this application you are able to add tasks to each sprint where each task could be assigned a status, such as "Complete", "pending", "In progress" and "not working"
 
-Sprint 1 - 15-17/10/2018
+![](https://i.gyazo.com/7aa3c66f2e629e083601c7973362af90.png)
+
+![](https://i.gyazo.com/61bfd66713e232366ae682bb777d8c22.png)
+
+![](https://i.gyazo.com/ae59d135baf176011ab8fc9b0ceff19b.png)
+
+![](https://i.gyazo.com/32f2eaf12682e0a662e06d7100532158.png)
