@@ -17,4 +17,3 @@
 * not being able to hit team members or yourself
 * entering new turns until one of the two teams win
 * disconnecting from the server
-
