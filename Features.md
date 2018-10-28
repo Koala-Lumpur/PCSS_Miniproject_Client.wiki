@@ -19,7 +19,7 @@
 * disconnecting from the server
 * Switching teams only works client-side
 
-# Known issues
+# Known issues:
 * Switching teams does not send any information about this to the server
 
 # Development issues:
