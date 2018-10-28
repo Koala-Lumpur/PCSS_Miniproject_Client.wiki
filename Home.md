@@ -6,3 +6,11 @@ This was created for a school project in the Medialogy line, Aalborg university 
 * On-line multiplayer board game or another client-server application. 
 * Has a lobby where games can be organised (eg. created, closed, joined and started)
 * Client-server architecture that supports at least 3 clients
+
+The Instructions are as follows:
+
+1. Download the repository for both the server and the client.
+2. Run the server.
+3. Run four seperate instances of the client.
+4. Enter a name, desired class in all four clients, following the instructions shown in the console.
+5. Type 'ready' in all four clients.
