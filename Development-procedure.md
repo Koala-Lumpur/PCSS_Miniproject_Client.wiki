@@ -1,17 +1,20 @@
 For this project it was required to use a SCRUM procedure, this meant that the project was split into different sprints where features would be implemented, these sprints lasted for three days each. The features being implemented during each sprint would be planned on the first day of every sprint.
 
 First we produced a product backlog, which looks as follows:
-* Multiple clients should be able to connect.
-* The server will receive the name of the players and store them.
-* For each player that joins the server will create an array object.
-* You should be able to enter commands in the server console.
-* Implement a lobby system.
-* The server should be able to store the class of a player and their health.
-* Send player information to clients in the lobby displaying names classes and teams
-* Should be able to process turns and player interaction.
-* Calculate results from turns.
-* Handle teams.
+* A startGame method should be created which allow a player to join the server lobby
+* The player should be able to select a name and class when connecting to the server
+* The name and class attribute should be sent to the server
+* The player should be able to select a team after connecting to the lobby
+* The player should be able to equip “x” number of items and/or spells before starting a game
+* Players should be able to fight against each other in a turn-based combat system
+* The computations (player interaction) done by the server should be sent back to the clients.
+* The clients should display the whole process of the game (turns, attacks, choices of spells, health status)
+* The players should be able to disconnect and leave the server
+* An enumerator should be used for getting most class information.
 * Players should be notified when other players connect.
+* The player should be able to switch teams at any time in the lobby
+* Commands for the client
+
 
 For planning the sprints a web application called ClickUp was used, where each sprint would be split up in a graphical interface that is easy to read. With this application you are able to tasks to each sprint where each task could ba assigned a status, such as "Complete", "pending", "In progress" and "not working"
 
