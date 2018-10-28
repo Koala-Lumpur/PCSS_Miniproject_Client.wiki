@@ -16,5 +16,12 @@ First we produced a product backlog, which looks as follows:
 * Commands for the client.
 
 
-For planning the sprints a web application called ClickUp was used, where each sprint would be split up in a graphical interface that is easy to read. With this application you are able to tasks to each sprint where each task could ba assigned a status, such as "Complete", "pending", "In progress" and "not working"
+For planning the sprints a web application called ClickUp was used, where each sprint would be split up in a graphical interface that is easy to read. With this application you are able to tasks to each sprint where each task could be assigned a status, such as "Complete", "pending", "In progress" and "not working"
 
+Sprint 1 - 15-17/10/2018
+1. A startGame method should be created
+2. The player should be able to enter a name when connecting to the server
+3. If the name attribute is empty or its value is null, the player should be forced to input a valid name 
+4. A method should check for invalid (empty) name entries
+5. The name should be sent to the server
+6. Various statistics and numbers 
