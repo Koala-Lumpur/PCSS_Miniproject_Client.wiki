@@ -12,7 +12,7 @@
 # Client features not implemented:
 
 * combat
-* dealing damage and sending the value to the server
+* dealing damage and sending the value to the server (Only works for the first three players)
 * getting hit by another player and receiving this value from the server
 * not being able to hit team members or yourself
 * entering new turns until one of the two teams win
